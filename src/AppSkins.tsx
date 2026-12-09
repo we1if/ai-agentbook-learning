@@ -35,6 +35,7 @@ import { safeMedia, type Item, type Runtime, type UiValue } from "./schema";
 import {
   appendChat,
   chatReply,
+  logChatItem,
   courseSummary,
   LESSONS,
   loadChat,
@@ -68,6 +69,8 @@ export type SkinProps = {
   onAddFriend?: (thread: string) => void;
   onCustomLesson?: (lessonId: string) => void;
   onNickOpen?: () => void;
+  revealT?: Map<string, number>;
+  workId?: string;
   customStatus?: {
     name: string;
     lessonId: string;
@@ -248,7 +251,7 @@ export function WeChatSkin(p: SkinProps) {
   const saveForm = () => {
     const name = fName.trim();
     if (!name) { setFormErr("角色名不能为空"); return; }
-    const builtin = ["__builtin__", "__builtin2__"];
+    const builtin = ["尼克·王尔德", "朱迪·霍普斯"];
     if (builtin.includes(name)) { setFormErr("这个名字和内置角色重了，换一个"); return; }
     if (chars.some((c) => c.name === name && c.id !== editingId)) { setFormErr("已有同名角色"); return; }
     if (!fBase.trim() || !fModel.trim()) { setFormErr("LLM 接口地址和模型名要填（还没有 key 可以先随便填，备课时会报错）"); return; }
@@ -291,14 +294,18 @@ export function WeChatSkin(p: SkinProps) {
   const sendChat = () => {
     const text = chatInput.trim();
     if (!text || chatBusy || !c0) return;
+    const myId = "chat-" + c0.id + "-" + loadChat(c0.id).length;
     appendChat(c0.id, { who: "me", body: text, time: nowTime() });
+    if (p.workId) logChatItem(p.workId, myId);
     setChatInput("");
     setChatBusy(true);
     setChatTick((v) => v + 1);
     void (async () => {
       try {
         const reply = await chatReply(c0, loadChat(c0.id), courseSummary());
+        const replyId = "chat-" + c0.id + "-" + loadChat(c0.id).length;
         appendChat(c0.id, { who: "char", body: reply, time: nowTime() });
+        if (p.workId) logChatItem(p.workId, replyId);
         setChatErr("");
       } catch (e) {
         setChatErr(String(e).slice(0, 120));
@@ -692,7 +699,14 @@ export function WeChatSkin(p: SkinProps) {
       ) : p.thread ? (
         <>
           <MessageList
-            items={[...threadItems, ...chatItems]}
+            items={[...threadItems, ...chatItems].sort((a, b) => {
+              const ka = p.revealT?.get(a.id);
+              const kb = p.revealT?.get(b.id);
+              if (ka !== undefined && kb !== undefined) return ka - kb;
+              if (ka !== undefined) return -1;
+              if (kb !== undefined) return 1;
+              return (a.time || "") < (b.time || "") ? -1 : 1;
+            })}
             creator={p.creator}
             onItem={p.onItem}
             onRead={p.onRead}

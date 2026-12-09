@@ -1,6 +1,8 @@
 import { StatusGlyph } from "./ios/StatusGlyph";
 import {
   charByName,
+  loadRevealLog,
+  logReveals,
   hasParkedNick,
   parkNick,
   resumeNick,
@@ -100,7 +102,7 @@ export function AppIcon({
   custom?: string;
   date?: string;
   time?: string;
-  // 示例剧本引导：该 App 有待查看的剧情入口时的一次性红点提示
+  // 紧急联络人引导：该 App 有待查看的剧情入口时的一次性红点提示
   hint?: boolean;
 }) {
   const a = getApp(id);
@@ -159,7 +161,7 @@ function PhoneRuntime({
   onOpen?: (app: string) => void;
   runtime?: Runtime;
   onRuntime?: (s: Runtime) => void;
-  // 示例剧本双手机：事件路由给游戏层（dispatchGame），本机不再自行 dispatch
+  // 紧急联络人双手机：事件路由给游戏层（dispatchGame），本机不再自行 dispatch
   onEvent?: (event: string, target: string) => void;
   // 双手机熄屏态：保留存在感与锁屏时间，不可交互
   dimmed?: boolean;
@@ -281,7 +283,7 @@ function PhoneRuntime({
   // agent-101：可拖动的「继续」按钮（白底小号；拖动结束才算点击）
   const [advPos, setAdvPos] = useState<{ x: number; y: number } | null>(null);
   const advDrag = useRef<{ px: number; py: number; bx: number; by: number; moved: boolean } | null>(null);
-  // 示例剧本：开场引导层（旁白 + 隐藏问答 + 称呼）只在首次游玩前出现
+  // 紧急联络人：开场引导层（旁白 + 隐藏问答 + 称呼）只在首次游玩前出现
   // agent-101 起其他作品不显示 EC 专属开场（开场旁白是 EC 剧本原文，硬编码于 Intro.tsx）
   const [introDone, setIntroDone] = useState(
     () =>
@@ -324,6 +326,7 @@ function PhoneRuntime({
     runtimeRef.current = next;
     setOwn(next);
     onRuntime?.(next);
+    if (work.id.startsWith("agent-101")) logReveals(work.id, next.unlocked || []);
   };
   useEffect(() => {
     let active = true;
@@ -380,7 +383,7 @@ function PhoneRuntime({
     }
     if (!creator) update(dispatch(work, runtimeRef.current, event, target));
   };
-  // 示例剧本：遗物交接后回到锁屏（__lock 变量驱动；解锁时故事清除该变量）
+  // 紧急联络人：遗物交接后回到锁屏（__lock 变量驱动；解锁时故事清除该变量）
   useEffect(() => {
     if (!creator && s.variables.__lock && !locked) setLocked(true);
   }, [s.variables.__lock, locked, creator]);
@@ -634,6 +637,8 @@ function PhoneRuntime({
                   onAddFriend={addFriend}
                   onCustomLesson={startCustomLesson}
                   customStatus={customStatus}
+                  revealT={new Map(loadRevealLog(work.id).map((r, i) => [r.id, i]))}
+                  workId={work.id}
                   onNickOpen={onNickOpen}
                   onUi={(key, value) => {
                     const current = runtimeRef.current;
@@ -700,7 +705,7 @@ function PhoneRuntime({
               />
             )}
           </AnimatePresence>
-          {/* 示例剧本引导：主屏/任意 App 内的提示条（进入平行世界时游戏层清除变量） */}
+          {/* 紧急联络人引导：主屏/任意 App 内的提示条（进入平行世界时游戏层清除变量） */}
           {onEvent &&
             !locked &&
             !dimmed &&
@@ -755,7 +760,7 @@ function PhoneRuntime({
                         setPanel("");
                         if (locked) beginUnlock();
                         else {
-                          // 示例剧本：通知点击跳转到当前剧情使用的聊天 App
+                          // 紧急联络人：通知点击跳转到当前剧情使用的聊天 App
                           const chatApp =
                             String(s.variables.__chatapp || "") ||
                             (installedApps.some((a) => a.id === "messages")
@@ -772,7 +777,7 @@ function PhoneRuntime({
                   ) : (
                     <p>没有新通知</p>
                   )}
-                  {/* 示例剧本：历轮平行记录归档——经历过的痕迹，可回看、不是重入入口 */}
+                  {/* 紧急联络人：历轮平行记录归档——经历过的痕迹，可回看、不是重入入口 */}
                   {archives?.length ? (
                     <div style={{ marginTop: 18 }}>
                       <h3 style={{ fontSize: 13, color: "#8b8e98", margin: "0 0 8px" }}>
@@ -822,7 +827,7 @@ function PhoneRuntime({
                       ))}
                     </div>
                   ) : null}
-                  {/* 示例剧本：随时可以从头开始（完全重置：回到输入名字，游玩次数归零） */}
+                  {/* 紧急联络人：随时可以从头开始（完全重置：回到输入名字，游玩次数归零） */}
                   {!creator && (
                     <button
                       style={{
@@ -881,7 +886,7 @@ function PhoneRuntime({
                       ),
                   );
                   return q
-                    ? `内置角色的提问 · ${q.label}`
+                    ? `尼克的提问 · ${q.label}`
                     : "故事来到一个岔路口";
                 })()}
               </span>
@@ -893,7 +898,7 @@ function PhoneRuntime({
                       s.choices.some((c) => c.target === t),
                     ),
                 )
-                  ? "选一个答案，内置角色现场点评。"
+                  ? "选一个答案，尼克现场点评。"
                   : "你会如何选择？"}
               </h3>
               {s.choices.map((c) => (
@@ -915,7 +920,7 @@ function PhoneRuntime({
               <p>{s.endings[s.endings.length - 1]}</p>
               <button
                 onClick={() => {
-                  // 示例剧本：重开 = 完全重置（回输入名字，游玩次数归零）
+                  // 紧急联络人：重开 = 完全重置（回输入名字，游玩次数归零）
                   fullRestart(work.id);
                 }}
               >
@@ -923,7 +928,7 @@ function PhoneRuntime({
               </button>
             </div>
           )}
-          {/* 示例剧本：剧情旁白转场（单机在手机屏内；双手机模式由全局层渲染） */}
+          {/* 紧急联络人：剧情旁白转场（单机在手机屏内；双手机模式由全局层渲染） */}
           {!creator && !onEvent && s.variables.__narration && !s.endings.length && (
             <div
               className="story-overlay narration"
@@ -990,7 +995,7 @@ function PhoneRuntime({
                   );
                   if (record?.kind === "audio" && safeMedia(record.media))
                     return <audio controls src={safeMedia(record.media)} />;
-                  // 示例剧本：通话字幕专用通道（__sub 变量），与通知列表完全隔离
+                  // 紧急联络人：通话字幕专用通道（__sub 变量），与通知列表完全隔离
                   const lines = String(s.variables.__sub || "")
                     .split("\n")
                     .filter(Boolean)
@@ -1330,6 +1335,8 @@ function AppContent({
   onCustomLesson,
   customStatus,
   onNickOpen,
+  revealT,
+  workId,
   work,
 }: {
   app: AppPlugin;
@@ -1347,6 +1354,8 @@ function AppContent({
   onAddFriend?: (thread: string) => void;
   onCustomLesson?: (name: string, lessonId: string) => void;
   onNickOpen?: () => void;
+  revealT?: Map<string, number>;
+  workId?: string;
   customStatus?: {
     name: string;
     lessonId: string;
@@ -1484,9 +1493,11 @@ function AppContent({
               }}
               customStatus={customStatus}
               state={state}
+              revealT={revealT}
+              workId={workId}
               onThread={(t) => {
                 setThread(t);
-                if (t === "__builtin__") onNickOpen?.();
+                if (t === "尼克·王尔德") onNickOpen?.();
               }}
             />
           </Suspense>

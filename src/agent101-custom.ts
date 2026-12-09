@@ -415,7 +415,7 @@ export function removeGens(charId: string) {
 }
 
 // ---------- 链路挂起/恢复（引擎只有一个 awaiting 槽） ----------
-// 内置角色链路的待续门控存进 runtime 变量；自定义链路开讲前挂起，回到内置角色时恢复。
+// 尼克链路的待续门控存进 runtime 变量；自定义链路开讲前挂起，回到尼克时恢复。
 const PARK_KEY = "agent101.parkedNick";
 const isNickNode = (id: string) => id.startsWith("u-") || /^q[12]/.test(id);
 
@@ -473,10 +473,11 @@ export function loadChat(charId: string): ChatMsg[] {
     return [];
   }
 }
-export function appendChat(charId: string, msg: ChatMsg) {
+export function appendChat(charId: string, msg: ChatMsg): number {
   const all = loadChat(charId);
   all.push(msg);
   localStorage.setItem(CHAT_PREFIX + charId, JSON.stringify(all));
+  return all.length - 1;
 }
 export function nowTime(): string {
   const t = new Date();
@@ -545,4 +546,39 @@ export function courseSummary(): string {
     })
     .filter(Boolean)
     .join("\n");
+}
+
+// ---------- 揭示时间线：记录每条消息「实际被点开」的时间，渲染按真实顺序排 ----------
+const REVEAL_PREFIX = "agent101.reveallog.";
+
+export function loadRevealLog(workId: string): { id: string; t: string }[] {
+  try {
+    const raw = JSON.parse(localStorage.getItem(REVEAL_PREFIX + workId) || "[]");
+    return Array.isArray(raw) ? raw : [];
+  } catch {
+    return [];
+  }
+}
+
+// update() 时调用：runtime.unlocked 里出现的新 id 记入时间线
+// （旧进度首次迁移时 t 记为空串，排序回落到消息自带时间，保持原顺序）
+function pushLog(workId: string, id: string, t: string) {
+  const log = loadRevealLog(workId);
+  log.push({ id, t });
+  localStorage.setItem(REVEAL_PREFIX + workId, JSON.stringify(log));
+}
+
+export function logReveals(workId: string, unlocked: string[]) {
+  if (!unlocked.length) return;
+  const log = loadRevealLog(workId);
+  const seen = new Set(log.map((r) => r.id));
+  const fresh = unlocked.filter((id) => !seen.has(id));
+  if (!fresh.length) return;
+  const t = log.length === 0 ? "" : nowTime();
+  for (const id of fresh) pushLog(workId, id, t);
+}
+
+// 自由聊天消息进同一条时间线（排序用：日志顺序 = 真实先后）
+export function logChatItem(workId: string, id: string) {
+  pushLog(workId, id, nowTime());
 }
