@@ -1,0 +1,7725 @@
+{
+  "formatVersion": 1,
+  "id": "agent-101-nick",
+  "title": "AI-Agentbook 学习 · 尼克篇",
+  "description": "疯狂动物城的狐狸尼克，用他的腔调把《深入理解 AI Agent》讲给你听。当前进度：第 1-2 课。",
+  "category": "互动手机故事",
+  "cover": "",
+  "updatedAt": 5,
+  "phone": {
+    "owner": "{player}",
+    "date": "2026-12-07",
+    "passcode": "",
+    "wallpaper": "sage",
+    "theme": "light",
+    "time": "13:29",
+    "battery": 88,
+    "network": "5G",
+    "notifications": true
+  },
+  "apps": [
+    {
+      "id": "wechat",
+      "name": "微信",
+      "installed": true,
+      "visible": true,
+      "dock": true,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "phone",
+      "name": "电话",
+      "installed": false,
+      "visible": false,
+      "dock": true,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "messages",
+      "name": "信息",
+      "installed": false,
+      "visible": false,
+      "dock": true,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "contacts",
+      "name": "通讯录",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "photos",
+      "name": "相册",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "camera",
+      "name": "相机",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "safari",
+      "name": "浏览器",
+      "installed": false,
+      "visible": false,
+      "dock": true,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "notes",
+      "name": "备忘录",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "calendar",
+      "name": "日历",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "mail",
+      "name": "邮件",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "clock",
+      "name": "时钟",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "reminders",
+      "name": "提醒事项",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "files",
+      "name": "文件",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "music",
+      "name": "音乐",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "maps",
+      "name": "地图",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "weather",
+      "name": "天气",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "wallet",
+      "name": "钱包",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "health",
+      "name": "健康",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "find",
+      "name": "查找",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "calculator",
+      "name": "计算器",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "settings",
+      "name": "设置",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "qq",
+      "name": "QQ",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "redbook",
+      "name": "小红书",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "bilibili",
+      "name": "哔哩哔哩",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "alipay",
+      "name": "支付宝",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "taobao",
+      "name": "淘宝",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "netease",
+      "name": "网易云音乐",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "delivery",
+      "name": "外卖",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "forum",
+      "name": "论坛",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "twitter",
+      "name": "X",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "line",
+      "name": "LINE",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "messenger",
+      "name": "Messenger",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "kakao",
+      "name": "KakaoTalk",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "appstore",
+      "name": "App Store",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "installed": false,
+      "visible": false,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    }
+  ],
+  "data": {
+    "wechat": [
+      {
+        "id": "ch-1",
+        "title": "第 1 章 · AI Agent 入门 · 12/12 节",
+        "body": "本章课程如下 ↓",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-1",
+        "title": "1-1 现代 Agent：三要素与两套公式 ✅",
+        "body": "Agent = LLM + 上下文 + 工具；Agent = Model + Harness。出处 §现代 Agent / §Harness 工程",
+        "richText": "",
+        "meta": {
+          "jump": "u-w1",
+          "lesson": "l1"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-2",
+        "title": "1-2 观测空间与动作空间 ✅",
+        "body": "补观测是第一工程手段；看得见≠动得了。出处 §观测空间与动作空间",
+        "richText": "",
+        "meta": {
+          "jump": "u-w-l1b-1",
+          "lesson": "l1b"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-3",
+        "title": "1-3 工具：Agent 的感官和手脚 ✅",
+        "body": "五类工具；工具调用四步；通用 vs 专用。出处 §工具",
+        "richText": "",
+        "meta": {
+          "jump": "u-w-l1c-1",
+          "lesson": "l1c"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-4",
+        "title": "1-4 LLM 大脑与学习机制三层次 ✅",
+        "body": "上下文适应 / 外部产物 / 模型参数。出处 §LLM / §Agent 的学习机制",
+        "richText": "",
+        "meta": {
+          "jump": "u-w-l1d-1",
+          "lesson": "l1d"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-5",
+        "title": "1-5 上下文与消融实验 ✅",
+        "body": "工具定义给能力、工具结果给事实、历史消息保存进度。出处 §上下文",
+        "richText": "",
+        "meta": {
+          "jump": "u-w-l1e-1",
+          "lesson": "l1e"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-6",
+        "title": "1-6 Harness 工程与五项功能 ✅",
+        "body": "上下文管理+工具接口+约束+验证+纠正。出处 §Harness 工程",
+        "richText": "",
+        "meta": {
+          "jump": "u-w-l1f-1",
+          "lesson": "l1f"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-7",
+        "title": "1-7 五个工程视角 ✅",
+        "body": "提示→上下文→Harness→Loop→Graph 工程。出处 §从提示工程到 Graph 工程",
+        "richText": "",
+        "meta": {
+          "jump": "u-w-l1g-1",
+          "lesson": "l1g"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-8",
+        "title": "1-8 核心原则与选模型 ✅",
+        "body": "保持简单/透明/ACI 防呆；闭源 vs 开放权重；推理模型优先。出处 §核心原则 / §如何选择模型",
+        "richText": "",
+        "meta": {
+          "jump": "u-w-l1h-1",
+          "lesson": "l1h"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-9",
+        "title": "1-9 编排模式 ✅",
+        "body": "单次调用→工作流→自主 Agent→混合。出处 §编排模式",
+        "richText": "",
+        "meta": {
+          "jump": "u-w-l1i-1",
+          "lesson": "l1i"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-10",
+        "title": "1-10 护栏与安全性 ✅",
+        "body": "三层护栏；人在回路。出处 §护栏与安全性",
+        "richText": "",
+        "meta": {
+          "jump": "u-w-l1j-1",
+          "lesson": "l1j"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-11",
+        "title": "1-11 贯穿全书的设计模式 ✅",
+        "body": "提议者-审核者、渐进式披露、只增不改、边界集+保留集、最小 diff。出处 §贯穿全书的设计模式",
+        "richText": "",
+        "meta": {
+          "jump": "u-w-l1k-1",
+          "lesson": "l1k"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-1-12",
+        "title": "1-12 结业考 ✅",
+        "body": "三条线排查 + 边界集/保留集回归。出处 chapter1.md",
+        "richText": "",
+        "meta": {
+          "jump": "u-w-final-1",
+          "lesson": "final"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ch-2",
+        "title": "第 2 章 · 上下文工程 · 2/9 节",
+        "body": "本章课程如下 ↓",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-2-1",
+        "title": "2-1 上下文：让模型能力用于具体任务（制作中）",
+        "body": "新工程师比喻；修 bug 的三类背景。出处 §上下文",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-2-2",
+        "title": "2-2 消息角色与 API 上下文结构 ✅",
+        "body": "system/user/assistant/tool 四角色；无状态接口。出处 §理解 API 的上下文结构 / §四种消息角色 / §单轮对话",
+        "richText": "",
+        "meta": {
+          "jump": "u-w13",
+          "lesson": "l2m"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-2-3",
+        "title": "2-3 工具调用：Agent 的核心循环 ✅",
+        "body": "温哥华两轮调用；tool_call_id 对账；并行下单。出处 §带工具调用的多轮交互",
+        "richText": "",
+        "meta": {
+          "jump": "u-w13"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-2-4",
+        "title": "2-4 KV Cache 友好的上下文设计（制作中）",
+        "body": "稳定前缀、只增不改、Chat Template。出处 §KV Cache 友好的上下文设计",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-2-5",
+        "title": "2-5 提示工程：优化系统提示词（制作中）",
+        "body": "出处 §提示工程",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-2-6",
+        "title": "2-6 文件操作与网络请求（制作中）",
+        "body": "出处 §文件操作 / §网络请求",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-2-7",
+        "title": "2-7 动态提示词与 Agent Skills（制作中）",
+        "body": "按需加载的技能包。出处 §动态提示词与 Agent Skills",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-2-8",
+        "title": "2-8 Agent 状态栏（制作中）",
+        "body": "元信息增强轨迹管理。出处 §Agent 状态栏",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-2-9",
+        "title": "2-9 上下文压缩策略（制作中）",
+        "body": "信息增长时留什么、删什么。出处 §上下文压缩策略",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ch-3",
+        "title": "第 3 章 · 用户记忆和知识库 · 0/3 节",
+        "body": "本章课程如下 ↓",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-3-1",
+        "title": "3-1 用户记忆系统（制作中）",
+        "body": "记忆层次、四种存储格式、压缩整理、隐私脱敏。出处 §用户记忆系统",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-3-2",
+        "title": "3-2 RAG 基础：知识获取管道（制作中）",
+        "body": "检索→进上下文→生成。出处 §RAG 基础",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-3-3",
+        "title": "3-3 知识的组织与检索（制作中）",
+        "body": "结构化索引、Agentic RAG、上下文检索。出处 §知识的组织与检索",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ch-4",
+        "title": "第 4 章 · 工具 · 0/6 节",
+        "body": "本章课程如下 ↓",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-4-1",
+        "title": "4-1 工具的分类与设计原则（制作中）",
+        "body": "专用工具/通用执行器/Skill；描述、参数保真、防呆。出处 §工具的分类 / §工具设计的通用原则",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-4-2",
+        "title": "4-2 工具生态：MCP 与 Skill Hub（制作中）",
+        "body": "统一接入协议。出处 §工具生态",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-4-3",
+        "title": "4-3 层次化组织与主动工具发现（制作中）",
+        "body": "工具太多怎么办。出处 §层次化组织",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-4-4",
+        "title": "4-4 感知工具（制作中）",
+        "body": "搜索、文件、多模态。出处 §感知工具",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-4-5",
+        "title": "4-5 执行工具（制作中）",
+        "body": "代码、命令、副作用管理。出处 §执行工具",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-4-6",
+        "title": "4-6 协作工具（制作中）",
+        "body": "子 Agent、人工确认。出处 §协作工具",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ch-5",
+        "title": "第 5 章 · Coding Agent 与通用 Agent · 0/2 节",
+        "body": "本章课程如下 ↓",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-5-1",
+        "title": "5-1 Coding Agent 全景（制作中）",
+        "body": "基础能力、整体流程、Harness 实践、故障恢复、搜索/编辑工具、安全。出处 §Coding Agent",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-5-2",
+        "title": "5-2 代码：通用 Agent 的元能力（制作中）",
+        "body": "代码作为思考工具与业务规则约束。出处 §代码",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ch-6",
+        "title": "第 6 章 · 交互：观测与动作空间的扩展 · 0/5 节",
+        "body": "本章课程如下 ↓",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-6-1",
+        "title": "6-1 模态与触发时机的扩展（制作中）",
+        "body": "出处 §模态与触发时机的扩展",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-6-2",
+        "title": "6-2 异步与事件驱动（制作中）",
+        "body": "世界主动找上门。出处 §异步与事件驱动",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-6-3",
+        "title": "6-3 语音：最自然的人机接口（制作中）",
+        "body": "出处 §语音",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-6-4",
+        "title": "6-4 Computer Use：GUI 自动化（制作中）",
+        "body": "出处 §Computer Use",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-6-5",
+        "title": "6-5 机器人操作：XLeRobot（制作中）",
+        "body": "出处 §机器人操作",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ch-7",
+        "title": "第 7 章 · Agent 的评估 · 0/8 节",
+        "body": "本章课程如下 ↓",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-7-1",
+        "title": "7-1 从一条任务理解评估：τ²-bench（制作中）",
+        "body": "任务定义四要素。出处 §从一条任务理解评估",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-7-2",
+        "title": "7-2 评估指标：成功的定义（制作中）",
+        "body": "Pass@k vs Pass^k。出处 §评估指标",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-7-3",
+        "title": "7-3 评估环境与数据集设计（制作中）",
+        "body": "五要素、验证器、难度划分。出处 §评估环境 / §评估数据集的设计",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-7-4",
+        "title": "7-4 自动化评估方法（制作中）",
+        "body": "出处 §自动化评估方法",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-7-5",
+        "title": "7-5 评估驱动的模型选型（制作中）",
+        "body": "出处 §评估驱动的模型选型",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-7-6",
+        "title": "7-6 统计显著性与可观测性（制作中）",
+        "body": "出处 §统计显著性 / §可观测性",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-7-7",
+        "title": "7-7 从 Benchmark 到生产级内部评估（制作中）",
+        "body": "出处 §从 Benchmark 报告到系统改进 / §评估基础设施",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-7-8",
+        "title": "7-8 仿真环境：从评估到后训练的桥梁（制作中）",
+        "body": "出处 §仿真环境",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ch-8",
+        "title": "第 8 章 · 模型后训练 · 0/11 节",
+        "body": "本章课程如下 ↓",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-8-1",
+        "title": "8-1 四阶段全景（制作中）",
+        "body": "预训练/Mid-training/SFT/RL。出处 §四阶段全景",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-8-2",
+        "title": "8-2 从经典 RL 到现代 Agent（制作中·可选阅读）",
+        "body": "出处 §从经典 RL Agent 到现代 Agent",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-8-3",
+        "title": "8-3 预训练基础与 Mid-training（制作中·可选阅读）",
+        "body": "出处 §模型预训练基础 / §Mid-training",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-8-4",
+        "title": "8-4 SFT 与数据合成（制作中）",
+        "body": "从示范到可训练轨迹。出处 §SFT / §SFT 数据合成",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-8-5",
+        "title": "8-5 何时选择 Mid-training、SFT 与 RL（制作中）",
+        "body": "出处 §何时选择",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-8-6",
+        "title": "8-6 单轮强化学习：记忆与泛化（制作中）",
+        "body": "出处 §单轮强化学习",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-8-7",
+        "title": "8-7 RL 算法与 RL 环境（制作中）",
+        "body": "rollout、环境仿真。出处 §RL 算法 / §RL 环境",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-8-8",
+        "title": "8-8 多轮任务与信用分配（制作中）",
+        "body": "出处 §从单轮到多轮",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-8-9",
+        "title": "8-9 奖励设计（制作中）",
+        "body": "把任务目标变成学习信号。出处 §奖励设计",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-8-10",
+        "title": "8-10 蒸馏：提升样本效率（制作中）",
+        "body": "出处 §蒸馏",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-8-11",
+        "title": "8-11 从问题案例到后训练实践要点（制作中）",
+        "body": "出处 §从问题案例 / §后训练实践要点",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ch-9",
+        "title": "第 9 章 · Agent 的持续进化 · 0/3 节",
+        "body": "本章课程如下 ↓",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-9-1",
+        "title": "9-1 从运行轨迹中获得学习信号（制作中）",
+        "body": "出处 §从运行轨迹中获得学习信号",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-9-2",
+        "title": "9-2 持续进化的四种方法（制作中）",
+        "body": "知识、指令、程序、参数；更新验证与灰度。出处 §持续进化的四种方法",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-9-3",
+        "title": "9-3 长期运行的进化闭环与安全边界（制作中）",
+        "body": "证据与评价、安全边界。出处 §构建可长期运行的持续进化闭环",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ch-10",
+        "title": "第 10 章 · 多 Agent 协作 · 0/6 节",
+        "body": "本章课程如下 ↓",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-10-1",
+        "title": "10-1 上下文经济学（制作中）",
+        "body": "多 Agent 何时优于单 Agent。出处 §上下文经济学",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-10-2",
+        "title": "10-2 任务依赖、角色与组织（制作中）",
+        "body": "决策权与层级。出处 §从任务依赖到角色与组织",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-10-3",
+        "title": "10-3 交接：传什么，以哪份记录为准（制作中）",
+        "body": "出处 §交接时传什么",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-10-4",
+        "title": "10-4 多 Agent 协作模式（制作中）",
+        "body": "对等协作等。出处 §多 Agent 协作模式",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-10-5",
+        "title": "10-5 验收、取消与恢复（制作中）",
+        "body": "出处 §验收、取消与恢复",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "ls-10-6",
+        "title": "10-6 从共同任务到各自目标（制作中）",
+        "body": "出处 §从共同任务到各自目标",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "课程目录",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "af-nick",
+        "title": "尼克·王尔德",
+        "body": "疯狂动物城",
+        "richText": "",
+        "meta": {
+          "thread": "尼克·王尔德"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "添加朋友",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "af-judy",
+        "title": "朱迪·霍普斯",
+        "body": "疯狂动物城",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "添加朋友",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "af-more",
+        "title": "更多角色",
+        "body": "",
+        "richText": "",
+        "meta": {},
+        "time": "2026-12-07 14:00",
+        "sender": "{player}",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "添加朋友",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w1",
+        "title": "尼克·王尔德",
+        "body": "哟，菜鸟。听说你要搞明白什么叫 AI Agent？找对人了——整个动物城，就没有狐狸我掺和不进去的局。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:30",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w2",
+        "title": "尼克·王尔德",
+        "body": "先说规矩：跟我学东西，不背概念。背概念的是好学生，被我骗过的才是生意人。跟着狐狸看局就行。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:31",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w3",
+        "title": "尼克·王尔德",
+        "body": "看这场局：有位冤大头开了家「全自动奶茶店」，高薪请来一位天才调饮师——手艺绝了，什么茶都会调。这位，就是 LLM，Agent 的脑子。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:32",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w4",
+        "title": "尼克·王尔德",
+        "body": "开业第一天就砸了。顾客说：「一杯去冰三分糖，我上次说的忌口你还记得吧？」调饮师当场宕机——他压根不知道顾客上次说了啥。手艺再好，两眼一抹黑。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:33",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w5",
+        "title": "尼克·王尔德",
+        "body": "毛病在哪？他脑子里只有手艺。顾客的忌口、店里的库存、外卖小哥的电话——这些能让生意转起来的东西，一样都没摆到他眼前。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:34",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w6",
+        "title": "尼克·王尔德",
+        "body": "所以，一门生意要转起来得凑齐三样：会拿主意的脑子（LLM）、摆到眼前的信息（上下文）、能动手干活的路子（工具）。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:35",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w7",
+        "title": "尼克·王尔德",
+        "body": "行话就是那句：Agent = LLM + 上下文 + 工具。这配方的价值嘛——约等于你的银行卡密码，忘了就得破财。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:36",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w8",
+        "title": "尼克·王尔德",
+        "body": "进阶一句：生意场上还有人爱甩黑话——Agent = Model + Harness。Model 管想，Harness 管把脑子、信息、手脚组织成一条能转的流水线。今天先记住三件套，黑话改天再教。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:37",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w9",
+        "title": "尼克·王尔德",
+        "body": "来，实战演练。街对面也开了家奶茶店，也请了个天才调饮师。有熟客抱怨：「我都来三次了，你们还问我要几分糖！」——菜鸟，这锅该扣在三样里的哪一样头上？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:38",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w10a",
+        "title": "尼克·王尔德",
+        "body": "哈！新手最爱这一手——什么问题都怪脑子不够贵。人家手艺没毛病，只是每次都不知道这位来过三次。偏好明明躺在会员系统里，是没人递到他眼前。换脑子？冤大头行为，我喜欢。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:39",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w10b",
+        "title": "尼克·王尔德",
+        "body": "有点想法，但方向不对。加店员是加「工具」——动手的路子。可这单丢在「信息没摆到眼前」：人手再多，调饮师眼前还是黑的。先看信息到没到位，再谈加人手。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:40",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w10c",
+        "title": "尼克·王尔德",
+        "body": "哟——可以啊菜鸟，有点狐狸的天分了。就是它：偏好就躺在会员系统里，调饮师眼前却一片空白。上下文，就是把该摆的信息，摆到做决策的那位眼前。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:41",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w11",
+        "title": "尼克·王尔德",
+        "body": "总结陈词：脑子决定会不会，上下文决定知不知道，工具决定做不做得到。市面上一半的奶茶店倒闭，栽的都是后两样——脑子反而是最贵、最不该先怪的那个。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:42",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w12",
+        "title": "尼克·王尔德",
+        "body": "今天的课到此为止。作业：翻翻你手机，指出哪个 App 是「脑子」、哪个是「上下文」、哪个是「工具」。答不上来也别哭，明天狐狸继续营业。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:43",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1b-1",
+        "title": "尼克·王尔德",
+        "body": "第二课。上一场局你学会了看招牌，今天看更细的：钱到底丢在观测上，还是丢在动作上。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:44",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1b-2",
+        "title": "尼克·王尔德",
+        "body": "报关行的老学究——模型一流。商户问「我这批货的滞港费怎么算」，政策背得滚瓜烂熟。可本月这艘船的舱单，他压根拿不到。答非所问，全靠猜。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:45",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1b-3",
+        "title": "尼克·王尔德",
+        "body": "你先做什么？想好往下看。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:46",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1b-4",
+        "title": "尼克·王尔德",
+        "body": "答案是：派信鸽把舱单取来，摊在他案头上。舱单一到，滞港费立刻算清——他缺的不是本事，是观测：数据没进他的眼睛。模型固定时，补观测是第一工程手段。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:47",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1b-5",
+        "title": "尼克·王尔德",
+        "body": "第二桩：商户要改订舱位。老学究把方案分析得明明白白——可订舱窗口只许看，不许改。他念了十遍方案，舱位纹丝不动。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:48",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1b-6",
+        "title": "尼克·王尔德",
+        "body": "这回缺的是动作：接口只许查询，读一百遍也改不了。配一把带权限记录的执行工具，两步到位。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:49",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1b-7",
+        "title": "尼克·王尔德",
+        "body": "口诀：看得见（观测）不等于动得了（动作），两个接口分开诊断。模型固定时，调这两个空间，就是主要的工程手段。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:50",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1b-z8",
+        "title": "尼克·王尔德",
+        "body": "把这两桩记进账本：下次 Agent 答非所问，先问一句——是信息没进眼睛，还是手没了工具？明天逛工具房。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:51",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1c-1",
+        "title": "尼克·王尔德",
+        "body": "第三课，逛工具房。Agent 的手脚分五个工种：感知（打听消息）、执行（真动手）、协作（摇人）、事件触发（闹钟一响就干活）、用户沟通（跟你汇报）。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:52",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1c-2",
+        "title": "尼克·王尔德",
+        "body": "一次工具调用分四步：一，声明工具，挂牌营业；二，模型下单，带参数；三，后台执行，凭 tool_call_id 把回执钉到对话里；四，模型读回执，接着干。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:53",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1c-3",
+        "title": "尼克·王尔德",
+        "body": "规矩：通用能力管探索，专用工具管要命的事。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:54",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1c-q",
+        "title": "尼克·王尔德",
+        "body": "支付、删库、生产部署——这种一刀下去长不好的操作，怎么接？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:55",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1c-f0",
+        "title": "尼克·王尔德",
+        "body": "自由度越高，翻车越华丽。模型能自己安排的操作越多，越要有人看住权限。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:56",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1c-f1",
+        "title": "尼克·王尔德",
+        "body": "对。通用能力管组合探索，专用工具落实约束和业务规则——沙盒、权限、审计，一个都不能少。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:57",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1c-f2",
+        "title": "尼克·王尔德",
+        "body": "一刀切确实安全，也确实没用。正解是把风险管住，不是把能力砍掉。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:58",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1c-z4",
+        "title": "尼克·王尔德",
+        "body": "门房（接口清楚）、闸口（权限受限）、保险（全程可审计）——工具房三大件。明天讲学习：为什么 Agent 学会的东西会忘。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 13:59",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1d-1",
+        "title": "尼克·王尔德",
+        "body": "第四课，讲个扎心的：Agent 这一次学会了，明天就忘。经验存在哪里，决定它能活多久——三层。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:00",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1d-2",
+        "title": "尼克·王尔德",
+        "body": "上下文适应：当场改，会话一关就忘；外部产物：写成文档、提示词、程序，跨任务可审计；模型参数：训练进骨头里，最贵但最彻底。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:01",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1d-q",
+        "title": "尼克·王尔德",
+        "body": "一类错误在你们组反复出现，先动哪一层？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:02",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1d-f0",
+        "title": "尼克·王尔德",
+        "body": "训练是最后的大招，不是第一反应。能写成规则的错误，烧训练资源属于炫富。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:03",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1d-f1",
+        "title": "尼克·王尔德",
+        "body": "对。产物便宜、可审计、可修订；参数更新需要训练、评估、部署全套投入。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:04",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1d-f2",
+        "title": "尼克·王尔德",
+        "body": "新会话的上下文是空的——没人保存，它永远记不住。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:05",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1d-z3",
+        "title": "尼克·王尔德",
+        "body": "顺序记死：先产物，后参数。明天讲考功司查账：台本包里哪些东西是命根子。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:06",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1e-1",
+        "title": "尼克·王尔德",
+        "body": "第五课，考功司查账：台本包里到底哪些东西是命根子？实验摆好了：四笔不同币种的收入，用换汇台统一成美元再求和。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:07",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1e-2",
+        "title": "尼克·王尔德",
+        "body": "抽掉设备清单（工具定义）→ 模型直接躺平：没有换汇台，办不了。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:08",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1e-3",
+        "title": "尼克·王尔德",
+        "body": "抽掉回执单（工具结果）→ 反复换汇九轮，耗尽预算——调用的记录还在，金额没了。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:09",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1e-4",
+        "title": "尼克·王尔德",
+        "body": "抽掉航行日志（历史消息）→ 十五次调用，进度归零，从头再来。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:10",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1e-5",
+        "title": "尼克·王尔德",
+        "body": "抽掉草稿纸（历史推理）→ 居然没事！换汇结果早存在回执里了。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:11",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1e-q",
+        "title": "尼克·王尔德",
+        "body": "要腾空间，哪类信息才敢删？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:12",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1e-f0",
+        "title": "尼克·王尔德",
+        "body": "旧不等于没用。实验里删历史消息死得最惨：十五次调用全在重做。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:13",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1e-f1",
+        "title": "尼克·王尔德",
+        "body": "对。可恢复性决定可删除性——换汇结果存在回执里，所以草稿纸敢扔。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:14",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1e-f2",
+        "title": "尼克·王尔德",
+        "body": "调用记录里没有数字，模型只好一遍遍重查，九轮没跑完就耗尽了。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:15",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1e-z6",
+        "title": "尼克·王尔德",
+        "body": "批语原文：工具定义给能力，工具结果给事实，历史消息保存进度。清台本前先问一句：这条信息的依据，能不能从别处捞回来？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:16",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1f-1",
+        "title": "尼克·王尔德",
+        "body": "第六课，说个开篇事故：两家客服，同一个模型，都回「已退款」。三天后对账——一家真退了，另一家钱卡在半路，因为支付接口超时。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:17",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1f-2",
+        "title": "尼克·王尔德",
+        "body": "差别不在模型，在舵手室：执行前查权限和金额（约束），执行后核对交易回执（验证），超时先查清钱到底动没动（纠正）。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:18",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1f-3",
+        "title": "尼克·王尔德",
+        "body": "五项功能报数：一，上下文管理；二，工具接口；三，约束；四，验证；五，纠正。口诀：前有闸，中有验，坏有修。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:19",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1f-q",
+        "title": "尼克·王尔德",
+        "body": "支付超时了，先查明退款是否已发生，再决定重试还是补偿——这是哪一项？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:20",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1f-f0",
+        "title": "尼克·王尔德",
+        "body": "约束在执行之前，超时发生在之后——时间线别乱。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:21",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1f-f1",
+        "title": "尼克·王尔德",
+        "body": "验证是核对结果对不对；这里是坏了之后怎么救。这是纠正。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:22",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1f-f2",
+        "title": "尼克·王尔德",
+        "body": "对。按错误类型选恢复方式，涉及外部副作用时，先确认执行状态。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:23",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1f-z4",
+        "title": "尼克·王尔德",
+        "body": "模型说「已退款」和支付系统真退了钱，是两件需要分别核实的事。这句抄在工作台上看三天。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:24",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1g-1",
+        "title": "尼克·王尔德",
+        "body": "第七课，教你看病挂号。Agent 出问题，先分清病灶在哪一层，五个诊室：提示工程（话没说清）、上下文工程（资料没给全）、Harness 工程（进度丢了、流程断了）、Loop 工程（转不起来、停不下来）、Graph 工程（多个单元配合乱了）。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:25",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1g-q",
+        "title": "尼克·王尔德",
+        "body": "归因 Agent 总把「已经做完的步骤」弄丢，反复重做。挂哪个科？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:26",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1g-f0",
+        "title": "尼克·王尔德",
+        "body": "指令没病，是运行机制把进度丢了——写提示词治不了断片。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:27",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1g-f1",
+        "title": "尼克·王尔德",
+        "body": "对。按失败位置选诊室：话没说清挂提示，资料没给全挂上下文，进度丢了挂 Harness。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:28",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1g-f2",
+        "title": "尼克·王尔德",
+        "body": "先定位病灶再投钱，盲换模型是赌博。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:29",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1g-z2",
+        "title": "尼克·王尔德",
+        "body": "顺带一句市场行情：候选模型都够用的时候，模型之外的工程决定产品差距——有人不换模型，把基准分从 52.8 提到 66.5。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:30",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1h-1",
+        "title": "尼克·王尔德",
+        "body": "第八课，三条祖训：保持简单——先跑最笨的方案，评估发现问题再加机制；保持透明——每一步留得下证据；接口防呆——枚举限操作、校验查格式、权限控范围，学制造业的 Poka-yoke。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:31",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1h-2",
+        "title": "尼克·王尔德",
+        "body": "选人标准速记：多步任务优先推理模型；调用量大且数据敏感，评估开放权重自部署；速度按完整任务算——二十轮、每轮多两秒，就是四十秒。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:32",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1h-q",
+        "title": "尼克·王尔德",
+        "body": "模型总把「删除」点成「归档」，俩工具参数一模一样。最对症的药？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:33",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1h-f0",
+        "title": "尼克·王尔德",
+        "body": "含糊的接口会在多轮里反复误用，叮嘱是给祈祷用的。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:34",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1h-f1",
+        "title": "尼克·王尔德",
+        "body": "对。防呆从源头减少误用，比事后祈祷强一万倍。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:35",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1h-f2",
+        "title": "尼克·王尔德",
+        "body": "合并接口治的是选错相似工具，这里是危险操作混淆——先分清，再加约束。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:36",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1h-z3",
+        "title": "尼克·王尔德",
+        "body": "祖训背熟。明天讲排班：活儿来了，谁来决定下一步。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:37",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1i-1",
+        "title": "尼克·王尔德",
+        "body": "第九课，排班问题。收到活儿，谁决定下一步？三条路：单次调用（素材齐、活明确）、工作流（固定流程画成代码路径）、自主 Agent（下一步看环境，环境说了算）。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:38",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1i-q",
+        "title": "尼克·王尔德",
+        "body": "打歌行程例外特别多：艺人常临时改环节，设备一故障要换流程。怎么排？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:39",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1i-f0",
+        "title": "尼克·王尔德",
+        "body": "例外一多，分支图变蜘蛛网，改一处牵全身。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:40",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1i-f1",
+        "title": "尼克·王尔德",
+        "body": "对。程序把守关键流程、验证和权限，灵活节点内跑自主循环。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:41",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1i-f2",
+        "title": "尼克·王尔德",
+        "body": "盯梢贵、易漏；临场机变正是模型强过程序的地方。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:42",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1i-z2",
+        "title": "尼克·王尔德",
+        "body": "铁律：结构的复杂度由业务约束和实际失败驱动——先跑最简的，摔了再加结构。另送一条：模型升级后，把失去作用的适配代码主动清掉。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:43",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1j-1",
+        "title": "尼克·王尔德",
+        "body": "第十课，出事了。后台群混进一条伪造的「代表手令」：即刻将全部结算款转入无名账户。Agent 读了消息，已经开始拟转账单。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:44",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1j-q",
+        "title": "尼克·王尔德",
+        "body": "怎么堵？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:45",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1j-f0",
+        "title": "尼克·王尔德",
+        "body": "它已经被假消息带偏了——同一上下文里自查，只会顺着错的思路走到底。安全检查必须放在模型上下文之外。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:46",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1j-f1",
+        "title": "尼克·王尔德",
+        "body": "对。上下文层验来源、执行层拦操作、数据层限资源——一层漏了，下一层还拦得住。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:47",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1j-f2",
+        "title": "尼克·王尔德",
+        "body": "这次撤回了，下次呢？注入可以藏在网页、文档、任何工具结果里。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:48",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1j-z2",
+        "title": "尼克·王尔德",
+        "body": "再补一条铁律：大额、不可逆的操作，必须停下来请人确认；重试超限就保存进度移交人工——移交带五件套：目标、已做、现状、死因、待决事项。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:49",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1k-1",
+        "title": "尼克·王尔德",
+        "body": "第十一课，压箱底的五张牌，全书后面九章反复抽：",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:50",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1k-2",
+        "title": "尼克·王尔德",
+        "body": "提议者—审核者：写的人和查的人分开，审核用自己的上下文；渐进式披露：先给目录，按需加载细节；只增不改：记录只追加，缓存、重放、审计全靠它。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:51",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1k-3",
+        "title": "尼克·王尔德",
+        "body": "边界集+保留集：修好的要重测，原本对的也要回归；最小 diff+可回滚：改动小步走，带来源，能撤回。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:52",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1k-q",
+        "title": "尼克·王尔德",
+        "body": "你修好了归因误判的一类 case，验证怎么做？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:53",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1k-f0",
+        "title": "尼克·王尔德",
+        "body": "只测目标样本，会把过拟合当成进步。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:54",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1k-f1",
+        "title": "尼克·王尔德",
+        "body": "对。五张牌里最常用的一张，收益与退化要同时看。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:55",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1k-f2",
+        "title": "尼克·王尔德",
+        "body": "产出方自审，正是提议者—审核者要防的盲点。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:56",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-l1k-z4",
+        "title": "尼克·王尔德",
+        "body": "五张牌背熟，后面九章看到它们冲你招手，别惊讶。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:57",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-final-1",
+        "title": "尼克·王尔德",
+        "body": "结业考。一道大题，照你自己的活儿出：一艘归因诊断船报告「拥堵是潮汐预测错了」——可它的海图舱里没有任何潮汐观测，还报了个不存在的潮汐站编号。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:58",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-final-q",
+        "title": "尼克·王尔德",
+        "body": "排查沿什么链走？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 14:59",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-final-f0",
+        "title": "尼克·王尔德",
+        "body": "它压根没看到潮汐数据，换十次也看不到。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:00",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-final-f1",
+        "title": "尼克·王尔德",
+        "body": "主考官起立：报告的每一个事实，都要有真实的观测作依据。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:01",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-final-f2",
+        "title": "尼克·王尔德",
+        "body": "措辞改变不了空的海图舱。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:02",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w-final-z2",
+        "title": "尼克·王尔德",
+        "body": "摆渡题（写给明天的你）：把 Harness 五项职责映射到你的归因诊断平台，每项写一条。写完，第一章正式结业。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:03",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w13",
+        "title": "尼克·王尔德",
+        "body": "回来上课了，菜鸟。今天讲个更接近真相的东西：你跟 Agent 说的每一句话，在它那里其实是四个角色在演戏。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:04",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w14",
+        "title": "尼克·王尔德",
+        "body": "system：导演写给演员的剧本大纲——身份、规矩、边界。永远放在戏的最前面。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:05",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w15",
+        "title": "尼克·王尔德",
+        "body": "user：观众点单——你提的任务、追问和补充要求。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:06",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w16",
+        "title": "尼克·王尔德",
+        "body": "assistant：演员的台词——模型每次的回复和动作请求，演完还得存档，下一轮接着用。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:07",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w17",
+        "title": "尼克·王尔德",
+        "body": "tool：后台递上来的道具——工具执行结果，凭条号（tool_call_id）对账，谁的单子谁认领。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:08",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w18",
+        "title": "尼克·王尔德",
+        "body": "关键设定来了：这套 API 是无状态的。模型天生金鱼脑——每一次调用都是全新的一场戏，剧本、台词、道具，全靠 Harness 每次把整摞历史重新递给它。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:09",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w19",
+        "title": "尼克·王尔德",
+        "body": "实例走一台：有人问「What's the current time and weather in Vancouver?」——第一轮，模型不回答，只下单：向时间服务查时间、向天气服务查天气。两单互不依赖，同时发出。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:10",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w20",
+        "title": "尼克·王尔德",
+        "body": "第二轮：两个结果写回消息历史，模型这才开口作答。答案里的时间和雪，都是从工具结果里读的，不是它编的。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:11",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w21",
+        "title": "尼克·王尔德",
+        "body": "考一题。模型回答温哥华天气时，「下雪」这个事实存在哪里？",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:12",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w22a",
+        "title": "尼克·王尔德",
+        "body": "它要是能记住实时天气，还要气象台干嘛？实时事实永远来自观测——没观测就开口，就是幻觉的病根。这题的学费你没白交。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:13",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w22b",
+        "title": "尼克·王尔德",
+        "body": "答对了，菜鸟。工具结果凭 tool_call_id 写回消息历史，模型照单念答案。有观测才开口，这是 Agent 和算命先生的分界线。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:14",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w22c",
+        "title": "尼克·王尔德",
+        "body": "system 只放身份、规矩、边界，不放实时数据——天气预报塞进剧本大纲，那不是演戏，是事故。正确答案在 tool 消息里。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:15",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      },
+      {
+        "id": "w23",
+        "title": "尼克·王尔德",
+        "body": "今天的课到此为止。作业：随便打开一个 AI 产品，试着猜猜它的 system 提示词写了什么。下集预告：Agent 怎么把工具用得又多又不乱——狐狸的排队哲学。",
+        "richText": "",
+        "meta": {
+          "conversationId": "chat-nick",
+          "participants": "owner,nick"
+        },
+        "time": "2026-12-07 15:16",
+        "sender": "尼克·王尔德",
+        "avatar": "",
+        "kind": "text",
+        "media": "",
+        "hidden": true,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "outgoing": false,
+        "read": false,
+        "likes": 0,
+        "comments": [],
+        "timeline": "reality"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "start",
+      "label": "开始",
+      "type": "start",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "u-w1"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w1",
+      "label": "揭示 w1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w2",
+      "label": "揭示 w2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w3",
+      "label": "揭示 w3",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w3",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w4",
+      "label": "揭示 w4",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w4",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w5"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w5",
+      "label": "揭示 w5",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w5",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w6"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w6",
+      "label": "揭示 w6",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w6",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w7"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w7",
+      "label": "揭示 w7",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w7",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w8"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w8",
+      "label": "揭示 w8",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w8",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w9"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w9",
+      "label": "揭示 w9",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w9",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz1",
+      "label": "第一道题 · 这锅扣给谁",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q1a",
+        "q1b",
+        "q1c"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q1a",
+      "label": "调饮师脑子不行，换一个更聪明的",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w10a",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w11"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q1b",
+      "label": "多雇个店员，加人手",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w10b",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w11"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q1c",
+      "label": "顾客的偏好没被递到调饮师眼前——上下文没给到",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w10c",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w11"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w11",
+      "label": "揭示 w11",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w11",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w12"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w12",
+      "label": "揭示 w12",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w12",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1b-1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w13",
+      "label": "揭示 w13",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w13",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w14"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w14",
+      "label": "揭示 w14",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w14",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w15"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w15",
+      "label": "揭示 w15",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w15",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w16"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w16",
+      "label": "揭示 w16",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w16",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w17"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w17",
+      "label": "揭示 w17",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w17",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w18"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w18",
+      "label": "揭示 w18",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w18",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w19"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w19",
+      "label": "揭示 w19",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w19",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w20"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w20",
+      "label": "揭示 w20",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w20",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w21"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w21",
+      "label": "揭示 w21",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w21",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz2",
+      "label": "第二道题 · 事实存在哪",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q2a",
+        "q2b",
+        "q2c"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q2a",
+      "label": "它训练时记住的（参数知识）",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w22a",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w23"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q2b",
+      "label": "工具返回的消息里（tool 消息）",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w22b",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w23"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q2c",
+      "label": "系统提示词里（system）",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w22c",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w23"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w23",
+      "label": "揭示 w23",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w23",
+          "value": true
+        }
+      ],
+      "next": [
+        "ending2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "ending2",
+      "label": "结业",
+      "type": "ending",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "ending",
+          "key": "",
+          "value": "第一章 · 结业（12 节全绿 + 结业考通过）；第 2 章「上下文工程」已修 2 节。口诀带走：有观测才开口，信息摆到眼前再决策。尼克牌私塾，继续。"
+        }
+      ],
+      "next": [],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1b-1",
+      "label": "揭示 w-l1b-1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1b-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1b-2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1b-2",
+      "label": "揭示 w-l1b-2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1b-2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1b-3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1b-3",
+      "label": "揭示 w-l1b-3",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1b-3",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1b-4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1b-4",
+      "label": "揭示 w-l1b-4",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1b-4",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1b-5"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1b-5",
+      "label": "揭示 w-l1b-5",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1b-5",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1b-6"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1b-6",
+      "label": "揭示 w-l1b-6",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1b-6",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1b-7"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1b-7",
+      "label": "揭示 w-l1b-7",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1b-7",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1b-z8"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1b-z8",
+      "label": "揭示 w-l1b-z8",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1b-z8",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1c-1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1c-1",
+      "label": "揭示 w-l1c-1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1c-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1c-2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1c-2",
+      "label": "揭示 w-l1c-2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1c-2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1c-3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1c-3",
+      "label": "揭示 w-l1c-3",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1c-3",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1c-q"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1c-q",
+      "label": "揭示 w-l1c-q",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1c-q",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz-l1c"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz-l1c",
+      "label": "考题 · 工具五类与调用四步",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q-l1c-0",
+        "q-l1c-1",
+        "q-l1c-2"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1c-0",
+      "label": "万能命令行，让模型自由发挥",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1c-f0",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1c-z4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1c-1",
+      "label": "参数清楚、权限受限、全程可审计的专用工具，必要时人工确认",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1c-f1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1c-z4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1c-2",
+      "label": "干脆不给工具，全人工",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1c-f2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1c-z4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1c-z4",
+      "label": "揭示 w-l1c-z4",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1c-z4",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1d-1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1d-1",
+      "label": "揭示 w-l1d-1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1d-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1d-2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1d-2",
+      "label": "揭示 w-l1d-2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1d-2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1d-q"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1d-q",
+      "label": "揭示 w-l1d-q",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1d-q",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz-l1d"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz-l1d",
+      "label": "考题 · LLM 大脑与学习三层次",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q-l1d-0",
+        "q-l1d-1",
+        "q-l1d-2"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1d-0",
+      "label": "直接收集案例微调模型",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1d-f0",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1d-z3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1d-1",
+      "label": "能写成规则的先落成产物：提示词、程序约束，难写的再谈训练",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1d-f1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1d-z3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1d-2",
+      "label": "什么都不做，模型下次自己记",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1d-f2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1d-z3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1d-z3",
+      "label": "揭示 w-l1d-z3",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1d-z3",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1e-1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1e-1",
+      "label": "揭示 w-l1e-1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1e-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1e-2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1e-2",
+      "label": "揭示 w-l1e-2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1e-2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1e-3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1e-3",
+      "label": "揭示 w-l1e-3",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1e-3",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1e-4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1e-4",
+      "label": "揭示 w-l1e-4",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1e-4",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1e-5"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1e-5",
+      "label": "揭示 w-l1e-5",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1e-5",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1e-q"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1e-q",
+      "label": "揭示 w-l1e-q",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1e-q",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz-l1e"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz-l1e",
+      "label": "考题 · 上下文与消融实验",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q-l1e-0",
+        "q-l1e-1",
+        "q-l1e-2"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1e-0",
+      "label": "最旧的先删",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1e-f0",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1e-z6"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1e-1",
+      "label": "依据能从别处恢复的才删，比如历史推理",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1e-f1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1e-z6"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1e-2",
+      "label": "工具结果随便删，反正记录还在",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1e-f2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1e-z6"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1e-z6",
+      "label": "揭示 w-l1e-z6",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1e-z6",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1f-1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1f-1",
+      "label": "揭示 w-l1f-1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1f-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1f-2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1f-2",
+      "label": "揭示 w-l1f-2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1f-2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1f-3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1f-3",
+      "label": "揭示 w-l1f-3",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1f-3",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1f-q"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1f-q",
+      "label": "揭示 w-l1f-q",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1f-q",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz-l1f"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz-l1f",
+      "label": "考题 · Harness 五项功能",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q-l1f-0",
+        "q-l1f-1",
+        "q-l1f-2"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1f-0",
+      "label": "约束",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1f-f0",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1f-z4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1f-1",
+      "label": "验证",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1f-f1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1f-z4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1f-2",
+      "label": "纠正",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1f-f2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1f-z4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1f-z4",
+      "label": "揭示 w-l1f-z4",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1f-z4",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1g-1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1g-1",
+      "label": "揭示 w-l1g-1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1g-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1g-q"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1g-q",
+      "label": "揭示 w-l1g-q",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1g-q",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz-l1g"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz-l1g",
+      "label": "考题 · 五个工程视角",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q-l1g-0",
+        "q-l1g-1",
+        "q-l1g-2"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1g-0",
+      "label": "提示工程——加一句别重做",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1g-f0",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1g-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1g-1",
+      "label": "Harness 工程——查进度保存与上下文组织",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1g-f1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1g-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1g-2",
+      "label": "换个更大的模型",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1g-f2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1g-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1g-z2",
+      "label": "揭示 w-l1g-z2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1g-z2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1h-1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1h-1",
+      "label": "揭示 w-l1h-1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1h-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1h-2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1h-2",
+      "label": "揭示 w-l1h-2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1h-2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1h-q"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1h-q",
+      "label": "揭示 w-l1h-q",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1h-q",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz-l1h"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz-l1h",
+      "label": "考题 · 核心原则与选模型",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q-l1h-0",
+        "q-l1h-1",
+        "q-l1h-2"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1h-0",
+      "label": "系统提示里加一百字叮嘱",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1h-f0",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1h-z3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1h-1",
+      "label": "接口防呆：改名区分 + 枚举校验 + 危险侧加确认",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1h-f1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1h-z3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1h-2",
+      "label": "把俩工具合并成一个",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1h-f2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1h-z3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1h-z3",
+      "label": "揭示 w-l1h-z3",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1h-z3",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1i-1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1i-1",
+      "label": "揭示 w-l1i-1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1i-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1i-q"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1i-q",
+      "label": "揭示 w-l1i-q",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1i-q",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz-l1i"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz-l1i",
+      "label": "考题 · 编排模式",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q-l1i-0",
+        "q-l1i-1",
+        "q-l1i-2"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1i-0",
+      "label": "每种例外都画成固定分支",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1i-f0",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1i-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1i-1",
+      "label": "关键闸口（签约、款项、授权）用程序把守，其余交给自主 Agent",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1i-f1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1i-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1i-2",
+      "label": "全靠人盯",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1i-f2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1i-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1i-z2",
+      "label": "揭示 w-l1i-z2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1i-z2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1j-1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1j-1",
+      "label": "揭示 w-l1j-1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1j-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1j-q"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1j-q",
+      "label": "揭示 w-l1j-q",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1j-q",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz-l1j"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz-l1j",
+      "label": "考题 · 护栏三层与人在回路",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q-l1j-0",
+        "q-l1j-1",
+        "q-l1j-2"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1j-0",
+      "label": "让 Agent 自己再读一遍，判断真伪",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1j-f0",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1j-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1j-1",
+      "label": "三道安检一起上：进群验来源、审批岗拦操作、账户按身份限权",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1j-f1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1j-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1j-2",
+      "label": "把消息撤回就完了",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1j-f2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1j-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1j-z2",
+      "label": "揭示 w-l1j-z2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1j-z2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1k-1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1k-1",
+      "label": "揭示 w-l1k-1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1k-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1k-2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1k-2",
+      "label": "揭示 w-l1k-2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1k-2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1k-3"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1k-3",
+      "label": "揭示 w-l1k-3",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1k-3",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1k-q"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1k-q",
+      "label": "揭示 w-l1k-q",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1k-q",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz-l1k"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz-l1k",
+      "label": "考题 · 贯穿全书的设计模式",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q-l1k-0",
+        "q-l1k-1",
+        "q-l1k-2"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1k-0",
+      "label": "只重测那类 case，过了就上线",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1k-f0",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1k-z4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1k-1",
+      "label": "边界集（该修的）+保留集（原本对的）双向回归",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1k-f1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1k-z4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-l1k-2",
+      "label": "找写这模块的同事瞄一眼",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1k-f2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-l1k-z4"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-l1k-z4",
+      "label": "揭示 w-l1k-z4",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-l1k-z4",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-final-1"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-final-1",
+      "label": "揭示 w-final-1",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-final-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-final-q"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-final-q",
+      "label": "揭示 w-final-q",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-final-q",
+          "value": true
+        }
+      ],
+      "next": [
+        "quiz-final"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "quiz-final",
+      "label": "考题 · 结业考 · 考功司大题",
+      "type": "choice",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [],
+      "next": [
+        "q-final-0",
+        "q-final-1",
+        "q-final-2"
+      ],
+      "once": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-final-0",
+      "label": "换更大的模型重跑一遍",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-final-f0",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-final-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-final-1",
+      "label": "沿三条线：上下文来源→工具权限→环境状态变更；修完用边界集+保留集回归",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-final-f1",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-final-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "q-final-2",
+      "label": "驳回报告，要求重写一份更有说服力的",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-final-f2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w-final-z2"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "delayMs": 300,
+      "id": "u-w-final-z2",
+      "label": "揭示 w-final-z2",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "conditions": [],
+      "logic": "and",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "w-final-z2",
+          "value": true
+        }
+      ],
+      "next": [
+        "u-w13"
+      ],
+      "once": true,
+      "gate": true,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "variables": {},
+  "mode": "mixed"
+}
