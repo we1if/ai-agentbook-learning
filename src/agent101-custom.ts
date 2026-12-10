@@ -82,7 +82,7 @@ export function customEndGate(charId: string, lessonId: string): string | null {
   if (!gen) return null;
   const n = gen.n ?? 0;
   const seqLen = gen.opening.length + (gen.question ? 1 : 0) + gen.wrap.length;
-  return `cg-${charId}-${lessonId}-g${n}-${seqLen - 1}`;
+  return `cg-${charId}-${lessonId}${genSuffix(n)}-${seqLen - 1}`;
 }
 export function lessonLearned(lessonId: string, completed: string[]): boolean {
   const spec = LESSONS[lessonId];
@@ -210,9 +210,11 @@ export async function generateLesson(
 }
 
 // ---------- 链路注入（运行时改内存里的 work，不动 story.json） ----------
-const charEvent = (charId: string, lessonId: string, n: number) => `ev-${charId}-${lessonId}-g${n}`;
-const charMsg = (charId: string, lessonId: string, n: number, k: number) => `cm-${charId}-${lessonId}-g${n}-${k}`;
-const charGate = (charId: string, lessonId: string, n: number, k: number) => `cg-${charId}-${lessonId}-g${n}-${k}`;
+// 第 0 代（无 n 字段的旧生成）不加后缀，兼容旧存档里已记录的节点 id
+const genSuffix = (n: number) => (n > 0 ? "-g" + n : "");
+const charEvent = (charId: string, lessonId: string, n: number) => `ev-${charId}-${lessonId}${genSuffix(n)}`;
+const charMsg = (charId: string, lessonId: string, n: number, k: number) => `cm-${charId}-${lessonId}${genSuffix(n)}-${k}`;
+const charGate = (charId: string, lessonId: string, n: number, k: number) => `cg-${charId}-${lessonId}${genSuffix(n)}-${k}`;
 
 export function hasChain(work: Work, charId: string, lessonId: string, n: number): boolean {
   return work.nodes.some((nd) => nd.id === charEvent(charId, lessonId, n));
@@ -341,10 +343,10 @@ export function injectLesson(
     n.next = after[i + 1] ? [after[i + 1]] : [];
   });
   if (hasQuiz) {
-    const optGateIds = [0, 1, 2].map((i) => `co-${char.id}-${lessonId}-g${genN}-${i}`);
+    const optGateIds = [0, 1, 2].map((i) => `co-${char.id}-${lessonId}${genSuffix(genN)}-${i}`);
     newNodes.push(
       baseNode({
-        id: "cq-" + char.id + "-" + lessonId + "-g" + genN,
+        id: "cq-" + char.id + "-" + lessonId + genSuffix(genN),
         label: "考题 · " + spec.title,
         type: "choice",
         next: optGateIds,
