@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "id": "agent-101-public",
-  "title": "AI-Agentbook 学习",
+  "title": "agentlearning",
   "description": "创建你的自定义讲师角色，跟随《深入理解 AI Agent》大纲学习。",
   "category": "互动手机故事",
   "cover": "",
