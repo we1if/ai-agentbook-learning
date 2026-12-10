@@ -69,6 +69,7 @@ export type SkinProps = {
   onAddFriend?: (thread: string) => void;
   onCustomLesson?: (lessonId: string) => void;
   onNickOpen?: () => void;
+  onCustomThreadOpen?: (name: string) => void;
   revealT?: Map<string, number>;
   workId?: string;
   customStatus?: {
@@ -378,12 +379,12 @@ export function WeChatSkin(p: SkinProps) {
     reader.readAsDataURL(file);
   };
   const conversations = [
-    ...new Set(
-      p.items
+    ...new Set([
+      ...p.items
         .filter((i) => !["朋友圈", "我", "课程目录", "添加朋友"].includes(i.folder))
         .map((i) => i.title),
-    ),
-    ...chars.map((c) => c.name),
+      ...chars.map((c) => c.name),
+    ]),
   ];
   const contacts = [
     ...new Set(p.items.map((i) => i.sender).filter((s) => s !== "我")),
@@ -806,15 +807,19 @@ export function WeChatSkin(p: SkinProps) {
                   const lastChat = chat.at(-1);
                   const lastStory = list.at(-1);
                   const last =
-                    lastChat && (!lastStory || lastChat.time > lastStory.time)
+                    (lastChat && (!lastStory || lastChat.time > lastStory.time)
                       ? {
                           avatar: "",
                           body: lastChat.body,
                           time: lastChat.time,
                           outgoing: lastChat.who === "me",
                         }
-                      : lastStory;
-                  if (!last) return null;
+                      : lastStory) || {
+                      avatar: "",
+                      body: "（点开继续课程）",
+                      time: "",
+                      outgoing: false,
+                    };
                   return (
                     <button
                       className="wx-chat-row"

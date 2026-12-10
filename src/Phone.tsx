@@ -6,10 +6,12 @@ import {
   hasParkedNick,
   parkNick,
   resumeNick,
+  customEndGate,
   lessonLearned,
   generateLesson,
   injectLesson,
   LESSONS,
+  SYLLABUS,
   loadGens,
   saveGen,
   firstUnfinishedLesson,
@@ -248,6 +250,25 @@ function PhoneRuntime({
   };
   const onNickOpen = () => {
     if (hasParkedNick(runtimeRef.current)) update(resumeNick(runtimeRef.current));
+  };
+  const onCustomThreadOpen = (name: string) => {
+    const char = charByName(name);
+    if (!char || !work.id.startsWith("agent-101")) return;
+    const s = runtimeRef.current;
+    // 已有待续内容（门控/选择题）就不动
+    if (s.awaiting || (s.scheduled || []).length || s.choices.length) return;
+    // 找该角色第一个「生成了但未学完」的课，重新派发链路（once:false 可重放续学）
+    const gens = loadGens(char.id);
+    for (const lid of SYLLABUS.order) {
+      const eg = customEndGate(char.id, lid);
+      if (gens[lid] && eg && !s.completed.includes(eg)) {
+        injectLesson(work, char, lid, gens[lid], LESSONS[lid]);
+        update(
+          dispatch(work, s, "charlesson", char.id + ":" + lid + ":" + (gens[lid].n ?? 0)),
+        );
+        return;
+      }
+    }
   };
   const addFriend = (name: string) => {
     // 自定义角色：添加即自动备第一节未学的课
@@ -640,6 +661,7 @@ function PhoneRuntime({
                   revealT={new Map(loadRevealLog(work.id).map((r, i) => [r.id, i]))}
                   workId={work.id}
                   onNickOpen={onNickOpen}
+                  onCustomThreadOpen={onCustomThreadOpen}
                   onUi={(key, value) => {
                     const current = runtimeRef.current;
                     update(
@@ -1335,6 +1357,7 @@ function AppContent({
   onCustomLesson,
   customStatus,
   onNickOpen,
+  onCustomThreadOpen,
   revealT,
   workId,
   work,
@@ -1354,6 +1377,7 @@ function AppContent({
   onAddFriend?: (thread: string) => void;
   onCustomLesson?: (name: string, lessonId: string) => void;
   onNickOpen?: () => void;
+  onCustomThreadOpen?: (name: string) => void;
   revealT?: Map<string, number>;
   workId?: string;
   customStatus?: {
@@ -1498,6 +1522,7 @@ function AppContent({
               onThread={(t) => {
                 setThread(t);
                 if (t === "尼克·王尔德") onNickOpen?.();
+                else onCustomThreadOpen?.(t);
               }}
             />
           </Suspense>
