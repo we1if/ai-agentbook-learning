@@ -25,12 +25,20 @@ run("npx vite build --config vite.agent101.config.ts")
 print("构建完成")
 
 # 3) 产物回根目录（Pages 从根目录服务）
+# 注意：assets/app-icons 是图标素材源（构建时读它决定是否启用原图标），
+# 不属于构建产物，目录替换时必须保留，否则下次构建会静默回退成 SVG 图标
 for item in (REPO / "dist-agent101").iterdir():
     dest = REPO / item.name
     if item.is_dir():
         if dest.exists():
-            shutil.rmtree(dest)
-        shutil.copytree(item, dest)
+            for child in dest.iterdir():
+                if child.name == "app-icons":
+                    continue
+                if child.is_dir():
+                    shutil.rmtree(child)
+                else:
+                    child.unlink()
+        shutil.copytree(item, dest, dirs_exist_ok=True)
     else:
         shutil.copyfile(item, REPO / item.name)
 
