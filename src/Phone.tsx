@@ -659,6 +659,7 @@ function PhoneRuntime({
                   onCustomLesson={startCustomLesson}
                   customStatus={customStatus}
                   revealT={new Map(loadRevealLog(work.id).map((r, i) => [r.id, i]))}
+                  revealTime={new Map(loadRevealLog(work.id).map((r) => [r.id, r.t]))}
                   workId={work.id}
                   onNickOpen={onNickOpen}
                   onCustomThreadOpen={onCustomThreadOpen}
@@ -1274,7 +1275,7 @@ function PhoneRuntime({
           onPointerUp={() => {
             const moved = advDrag.current?.moved;
             advDrag.current = null;
-            if (!moved) setOwn(dispatch(work, own, "advance", ""));
+            if (!moved) update(dispatch(work, own, "advance", ""));
           }}
         >
           继续 ▸
@@ -1359,6 +1360,7 @@ function AppContent({
   onNickOpen,
   onCustomThreadOpen,
   revealT,
+  revealTime,
   workId,
   work,
 }: {
@@ -1379,6 +1381,7 @@ function AppContent({
   onNickOpen?: () => void;
   onCustomThreadOpen?: (name: string) => void;
   revealT?: Map<string, number>;
+  revealTime?: Map<string, string>;
   workId?: string;
   customStatus?: {
     name: string;
@@ -1518,6 +1521,7 @@ function AppContent({
               customStatus={customStatus}
               state={state}
               revealT={revealT}
+              revealTime={revealTime}
               workId={workId}
               onThread={(t) => {
                 setThread(t);

@@ -581,6 +581,17 @@ export function logReveals(workId: string, unlocked: string[]) {
 }
 
 // 自由聊天消息进同一条时间线（排序用：日志顺序 = 真实先后）
+// 幂等：同一条消息（如回复的预留位）只记一次
 export function logChatItem(workId: string, id: string) {
+  const log = loadRevealLog(workId);
+  if (log.some((r) => r.id === id)) return;
   pushLog(workId, id, nowTime());
+}
+
+// 退掉预留位（回复生成失败时），避免占住时间线位置
+export function unlogChatItem(workId: string, id: string) {
+  const log = loadRevealLog(workId);
+  const next = log.filter((r) => r.id !== id);
+  if (next.length !== log.length)
+    localStorage.setItem(REVEAL_PREFIX + workId, JSON.stringify(next));
 }

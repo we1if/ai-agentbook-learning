@@ -36,6 +36,7 @@ import {
   appendChat,
   chatReply,
   logChatItem,
+  unlogChatItem,
   courseSummary,
   LESSONS,
   loadChat,
@@ -71,6 +72,7 @@ export type SkinProps = {
   onNickOpen?: () => void;
   onCustomThreadOpen?: (name: string) => void;
   revealT?: Map<string, number>;
+  revealTime?: Map<string, string>;
   workId?: string;
   customStatus?: {
     name: string;
@@ -295,20 +297,24 @@ export function WeChatSkin(p: SkinProps) {
   const sendChat = () => {
     const text = chatInput.trim();
     if (!text || chatBusy || !c0) return;
-    const myId = "chat-" + c0.id + "-" + loadChat(c0.id).length;
+    const idx = loadChat(c0.id).length;
+    const myId = "chat-" + c0.id + "-" + idx;
+    // 预留回复的位置：回复按「提问时」排，不受生成耗时影响
+    const replyId = "chat-" + c0.id + "-" + (idx + 1);
     appendChat(c0.id, { who: "me", body: text, time: nowTime() });
     if (p.workId) logChatItem(p.workId, myId);
+    if (p.workId) logChatItem(p.workId, replyId);
     setChatInput("");
     setChatBusy(true);
     setChatTick((v) => v + 1);
     void (async () => {
       try {
         const reply = await chatReply(c0, loadChat(c0.id), courseSummary());
-        const replyId = "chat-" + c0.id + "-" + loadChat(c0.id).length;
         appendChat(c0.id, { who: "char", body: reply, time: nowTime() });
         if (p.workId) logChatItem(p.workId, replyId);
         setChatErr("");
       } catch (e) {
+        if (p.workId) unlogChatItem(p.workId, replyId);
         setChatErr(String(e).slice(0, 120));
       } finally {
         setChatBusy(false);
@@ -704,9 +710,15 @@ export function WeChatSkin(p: SkinProps) {
               const ka = p.revealT?.get(a.id);
               const kb = p.revealT?.get(b.id);
               if (ka !== undefined && kb !== undefined) return ka - kb;
+              // 一方没有日志条目（时间线功能之前的旧消息）：按时间比，不再一律沉底
+              const ta =
+                ka !== undefined ? p.revealTime?.get(a.id) || "" : a.time || "";
+              const tb =
+                kb !== undefined ? p.revealTime?.get(b.id) || "" : b.time || "";
+              if (ta !== tb) return ta < tb ? -1 : 1;
               if (ka !== undefined) return -1;
               if (kb !== undefined) return 1;
-              return (a.time || "") < (b.time || "") ? -1 : 1;
+              return 0;
             })}
             creator={p.creator}
             onItem={p.onItem}
