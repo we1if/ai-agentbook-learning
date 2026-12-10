@@ -1,6 +1,7 @@
 import { StatusGlyph } from "./ios/StatusGlyph";
 import {
   charByName,
+  loadChars,
   loadRevealLog,
   logReveals,
   hasParkedNick,
@@ -908,9 +909,12 @@ function PhoneRuntime({
                         s.choices.some((c) => c.target === t),
                       ),
                   );
-                  return q
-                    ? `尼克的提问 · ${q.label}`
-                    : "故事来到一个岔路口";
+                  if (!q) return "故事来到一个岔路口";
+                  // 自定义角色的考题：从节点 id（cq-<charId>-...）反查角色名
+                  const c = loadChars().find((ch) =>
+                    q.id.startsWith("cq-" + ch.id + "-"),
+                  );
+                  return `${c ? c.name : "尼克"}的提问 · ${q.label}`;
                 })()}
               </span>
               <h3>
@@ -921,7 +925,21 @@ function PhoneRuntime({
                       s.choices.some((c) => c.target === t),
                     ),
                 )
-                  ? "选一个答案，尼克现场点评。"
+                  ? (() => {
+                      const q = work.nodes.find(
+                        (n) =>
+                          n.type === "choice" &&
+                          n.next.some((t) =>
+                            s.choices.some((c) => c.target === t),
+                          ),
+                      );
+                      const c = q
+                        ? loadChars().find((ch) =>
+                            q.id.startsWith("cq-" + ch.id + "-"),
+                          )
+                        : undefined;
+                      return `选一个答案，${c ? c.name : "尼克"}现场点评。`;
+                    })()
                   : "你会如何选择？"}
               </h3>
               {s.choices.map((c) => (
